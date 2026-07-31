@@ -1,0 +1,17 @@
+{
+  "name": "kigali-clipper-zone",
+  "version": "1.0.0",
+  "description": "Kigali Clipper Zone Salon - Barber Shop Website & Appointment Booking System",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "db:init": "mysql -u root < database/schema.sql"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
